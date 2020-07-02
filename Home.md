@@ -8,9 +8,9 @@ Google Stream is a video streaming service which offers a live streaming of Spor
 Following steps help you to download an Application.
 * Go to Google play store on your device and type ‘Google Stream’ in search field.
 * Select Google Stream Application from the list of search results.
-* Tap Install option to install an Application on your device.
+* Tap install to start installing an Application on your device.
 * Exit from the Play Store.
-* Open an installed App.
+* Open an installed Application.
 
 #### How to Sign into Google Stream Application:
 
