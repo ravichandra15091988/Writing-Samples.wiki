@@ -1,4 +1,4 @@
-# Welcome to the Google Stream Video!
+# Welcome to Google Stream Video!
 
 ### Getting Started
 Google Stream is a video streaming service which offers a live streaming of Sports and musical events, a wide variety of movies, famous TV shows and Documentaries. Users can stream on various devices using this Application.
