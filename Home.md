@@ -17,14 +17,14 @@ Following steps help you to download an Application.
 Following steps help you to start streaming on any device.
 * Create an account with a username and set a password Or you can login with google account using your user name and password.
 * Fill up the remaining details such as Name, Address, Phone Number, E-mail and Country after login to an application.
-* Choose membership plan if you need, otherwise select a ‘free trial’ option.
+* Choose membership plan if you need, otherwise select a ‘free trial’.
 * Enjoy your favourite shows and movies etc.
 
 ### Services and Benefits of Google Stream:
 
 Google Stream provides the following benefits:
 * 24/7 customer support, if you face any difficulties while streaming on your device.
-* 60 days free trail for new user and affordable plans to pick a wide variety of shows and movies after expiring your free trail.
+* 60 days free trial for new user and affordable plans to pick a wide variety of shows and movies after expiring your free trial.
 * Advertisement free streaming based on your plan.
 * You can watch your favourite shows and movies in various languages such as Chinese, Japanese, and English depends upon your choice and you can choose subtitles as per your choice(style and format of the subtitles).
 * Parental control option.
