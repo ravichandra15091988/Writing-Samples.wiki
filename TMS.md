@@ -1,4 +1,4 @@
-# Welcome to the TMS!
+# Welcome to TMS!
 
 ## 1. 0 Introduction
 A transportation management system (TMS) is enterprise software to manage the process of the movement and storage of goods .TMS is an
