@@ -33,6 +33,6 @@ Google Stream provides the following benefits:
 * Parental control option.
 * Download live shows and save which you can view later.
 * You can view Analytics of data used.
-* a **search field** to search various shows and movies in the top menu of your application.
+* a search field to search various shows and movies in the top menu of your application.
 * You can create more than 4 profiles in your account.
 
