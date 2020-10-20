@@ -60,12 +60,126 @@ Technical requirements are:
      - active internet connection
 
 **Logging in -  First time**
-1. Browser: Google Chrome or Firefox browser.
-2. URL : http://www.pier2pier.com/
-3. Registration: Provide the following details to register in the system.
+1. **Browser:** Google Chrome or Firefox browser.
+2. **URL:** http://www.pier2pier.com/
+3. **Registration:** Provide the following details to register in the system.
       - Your Company Mail
       - Your Name
       - Your Company Name
       - Your Company website
-4. Click Submit.
+4. Click **Submit.**
 ![image](https://user-images.githubusercontent.com/33195730/96561535-4fc03100-12dd-11eb-8d3c-9088749751c6.png)
+
+**How to use 3D Load Calculator**
+
+- **Navigating to 3D Load Calculator page**
+
+Click **3D Load Calculator** located on the left side of your home page.
+
+![2](https://user-images.githubusercontent.com/33195730/96563126-37e9ac80-12df-11eb-8f23-828e82788e27.png)
+
+**Start Tab**
+
+- Click **start calculation**
+
+![3](https://user-images.githubusercontent.com/33195730/96563122-361fe900-12df-11eb-8186-52ecf8e0429b.png)
+
+**Cargo Dimensions Tab**
+
+- Select the shape **(Box or Cylindrical cargo) or import data** from the excel file of your baggage.
+
+![4](https://user-images.githubusercontent.com/33195730/96563116-33bd8f00-12df-11eb-98a8-ff9ad93dbccd.png)
+
+- Enter dimensions**(width, length, height, and quantity) and name** of your baggage.
+
+- You can easily change the color of the item type after clicking on the color column. 
+
+- The color palette will pop up.
+
+- You can set the constraints: Rotation allowed, Stacking allowed, and include in loading. 
+     
+- Click **Next.**
+
+![5](https://user-images.githubusercontent.com/33195730/96563153-3fa95100-12df-11eb-9c1d-4ea031919bed.png)
+
+**Loading Tab**
+    - You have two options to choose: 
+        **a. Load as Bulk Cargo**
+        **b. Load on Pallets**
+
+![6](https://user-images.githubusercontent.com/33195730/96563150-3f10ba80-12df-11eb-8fef-9cdccd4754ff.png)
+
+**a. Load as Bulk Cargo**
+
+ - Select **Load as Bulk Cargo** button
+ - Click **Next**
+ - Goes to the **Equipment tab**
+
+  - **Equipment Tab**
+        - You have three options to choose:
+           **a. Select Standard Container**
+           **b. Select Default Container**
+           **c. Create or Select customised equipment**
+
+![7](https://user-images.githubusercontent.com/33195730/96563146-3e782400-12df-11eb-8eaa-a49696e6a66b.png)
+
+    - **a. Select Standard Container**
+
+        - Click **Select Standard Container** button, a dropdown list appears
+
+        - Select the options from dropdown list such as : 100% Container size, 90% Container size, and 20DC, 40DC or 40HC
+
+![8](https://user-images.githubusercontent.com/33195730/96563143-3ddf8d80-12df-11eb-8ac1-3120bdca9d47.png)
+
+    - **b. Select Default Container**
+
+       - Click **Select Default Container**, a dropdown list appears
+
+       - Select the options from the dropdown list based on your requirement
+
+![9](https://user-images.githubusercontent.com/33195730/96563137-3cae6080-12df-11eb-82ad-94b34be4ec57.png)
+
+     - **c. Create or Select customised equipment**
+       
+       - You can create your customised equipment using Create or Select customised equipment
+       - Fill the Equipment name, Length, width, Height, Door width, Door Height, and Maximum payload
+
+![10](https://user-images.githubusercontent.com/33195730/96563175-446e0500-12df-11eb-8d23-b2aa88c5e9a2.png)
+
+**b. Load on Pallets **
+
+   - Select the **Load on Pallets** button
+   - Click **Next**
+   - Goes to the **Pallets Tab**
+
+    **Pallets Tab**
+
+      - Click **Select Pallet type**, a dropdown list appears
+
+      - Select Pallet type from the dropdown list
+
+![11](https://user-images.githubusercontent.com/33195730/96563174-43d56e80-12df-11eb-905a-6fd2d8a1e496.png)
+
+      - You can customise your pallet by choosing **User Defined** 
+        
+      - Fill the Pallet width, length, Max. loading height level, Payload, Height, and weight
+
+![12](https://user-images.githubusercontent.com/33195730/96563171-433cd800-12df-11eb-8c60-e0f5c580750c.png)
+
+**Packing tab**
+
+  - You can restrict the constraints: **standard, Rotation/Turnup, Rotation/Turnside, No overstack, and No understack**
+
+  - You can select Loading direction also: **Floor to top, and Right to Left**
+
+![13](https://user-images.githubusercontent.com/33195730/96563166-42a44180-12df-11eb-9514-675ca5d8e97d.png)
+
+**Result Tab**
+
+  - You can see the result for your baggage in a 3D model
+
+![14](https://user-images.githubusercontent.com/33195730/96563162-420bab00-12df-11eb-8285-0c3ba7f51f95.png)
+
+**Support**
+
+The application is currently fully localised in the following languages: English, German, Spanish, Portuguese, Italian, French, Polish, Czech, Hungarian, Finnish,Swedish, and Vietnamese. We keep expanding this list on an ongoing basis.
