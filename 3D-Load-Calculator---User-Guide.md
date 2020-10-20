@@ -40,7 +40,7 @@ Organisations which want to ship their Cargo.
 * Priority groups that sort cargo items based on final destination
 * Manual load plan editor (adjust the placement and rotation for each box in the calculated load plan)
 * Define your vehicles or containers
-    -    Flatbed trailers with 1, 2 and 3 axles
+    -   Flatbed trailers with 1, 2 and 3 axles
     -   Trucks and trailers with 2 and 3 axles
     -   Trucks with semi trailers: 1, 2 and 3 axles
     -   Trucks with 2 and 3 axles
@@ -54,12 +54,14 @@ Organisations which want to ship their Cargo.
 The software is web-based and runs online in your web browser as SaaS(Software as a Service).
 
 Technical requirements are:
+
      - OS Windows 7 or higher and web-browser Chrome, Firefox, Edge or Mac OS X or higher with Chrome or Safari web-browser
      - 2 GB of RAM
      - we recommend using a computer not older than 4 years
      - active internet connection
 
 **Logging in -  First time**
+
 1. **Browser:** Google Chrome or Firefox browser.
 2. **URL:** http://www.pier2pier.com/
 3. **Registration:** Provide the following details to register in the system.
