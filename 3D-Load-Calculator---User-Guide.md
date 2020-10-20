@@ -68,3 +68,4 @@ Technical requirements are:
       - Your Company Name
       - Your Company website
 4. Click Submit.
+![image](https://user-images.githubusercontent.com/33195730/96561535-4fc03100-12dd-11eb-8d3c-9088749751c6.png)
