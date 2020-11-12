@@ -39,19 +39,19 @@ vendors (Transport Contractors).
 
 Create the below forms for seamless service to users and vendors.
 
-**Form 1:** For users to fill name of the person, contact details and
+**Form 1:** For users, to fill name of the person, contact details and
 an address to where the shipment/baggage to be delivered and
 payment details according to the relevant factors like weight, size
 of the baggage and distance between the sending and the
 receiving location.
 
-**Form 2:** For vendors to fill their respective details like name,
+**Form 2:** For vendors, to fill their respective details like name,
 contact information and location.
 
 **Form 3:** A form to locate and control the inventory details of the
-shipments/baggage for management who is using this application.
+shipments/baggage for management.
 
-**Form 4:** For users to raise complaints in case of delay in delivery,
+**Form 4:** For users, to raise complaints in case of delay in delivery,
 loss or any damage to the shipments/baggage.
 
 * Enable an automatic message to the users when they book an
