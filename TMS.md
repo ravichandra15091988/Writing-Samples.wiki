@@ -88,6 +88,6 @@ Follow this procedure to install TMS
 
 Building an application with advanced features has its challenges, but it
 certainly pays off a hundred times if you think how much easier it will be
-for our customers to implement your software’s capabilities.
+for our customers to implement your software capabilities.
 
 
