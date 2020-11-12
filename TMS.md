@@ -26,7 +26,7 @@ per shipping unit, delivery performance, to control service quality,
 analyze statistics and generate reports.
 
 ## 2. 0 Intended Audience
-Administrator : Administrator can be a user who uses TMS
+Administrators
 
 ## 3. 0 Building a TMS Application
 Following points to consider when building TMS.
@@ -37,7 +37,7 @@ name, address, contact information and history of previous orders
 using login credentials for users(Material Contractors) and
 vendors (Transport Contractors).
 
-Create the below forms for seamless service to users and vendors
+Create the below forms for seamless service to users and vendors.
 
 **Form 1:** For users to fill name of the person, contact details and
 an address to where the shipment/baggage to be delivered and
@@ -80,12 +80,13 @@ Ensure that your system meets the following requirements.
 Follow this procedure to install TMS
 1. Download the setup.exe file from a trusted source.
 2. Double click the setup.exe file.
-3. A dialog box appears on the screen to start installing TMS.
-4. Follow the next guidelines on the screen to complete the
+   A dialog box appears on the screen.
+3. Follow the next guidelines on the screen to complete the
 installation procedure.
-5. Click open to start TMS.
+4. Click open to start TMS.
 
 ## 5. 0 Conclusion
+
 Building an application with advanced features has its challenges, but it
 certainly pays off a hundred times if you think how much easier it will be
 for our customers to implement your software’s capabilities.
