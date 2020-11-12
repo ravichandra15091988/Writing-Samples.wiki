@@ -1,8 +1,8 @@
-# Welcome to TMS!
+# Welcome to Transport Management System(TMS)!
 
 ## 1. 0 Introduction
-A transportation management system (TMS) is enterprise software to manage the process of the movement and storage of goods .TMS is an
-integration platform that enables clients to handle and optimises all kinds of logistics operations.
+A transportation management system (TMS) is an enterprise software to manage the process of the movement and storage of goods .TMS is an
+integration platform that enables clients to handle and optimise all kinds of logistics operations.
 
 * Presents a request form to the consigner
 * Enables a platform to transport vendors to connect to the consigners
@@ -11,15 +11,15 @@ integration platform that enables clients to handle and optimises all kinds of l
 
 Using this tool we can perform these main functions which include Planning, Execution and Analysis.
 ### 1. 1 Planning
-On the basis of given parameters (distance, time, cost, a minimum
-required the number of stops, type of shipment, etc.), TMS is able to
-define optimal routes, plan loading schemes and calculate the
-expenses.
+On the basis of given parameters (distance, time, cost, the number of stops, type of shipment, etc.), TMS is able to
+define optimal routes, plan loading schemes and calculate the expenses.
+
 ### 1. 2 Execution
 This software monitors the execution of the shipment plan from point
 A to point B in the real-time mode. Drivers, carriers, and customers
 can access information on freight traffic, customs clearance,
 documents, automobile conditions, metrics, accidents, delays, etc.
+
 ### 1. 3 Analysis
 TMS uses key performance indicators (KPI), e.g. cost per mile, cost
 per shipping unit, delivery performance, to control service quality,
@@ -81,8 +81,7 @@ Follow this procedure to install TMS
 1. Download the setup.exe file from a trusted source.
 2. Double click the setup.exe file.
    A dialog box appears on the screen.
-3. Follow the next guidelines on the screen to complete the
-installation procedure.
+3. Follow the next guidelines on the screen to complete the installation procedure.
 4. Click open to start TMS.
 
 ## 5. 0 Conclusion
