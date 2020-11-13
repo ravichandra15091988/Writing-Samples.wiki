@@ -22,9 +22,9 @@ can access information on freight traffic, customs clearance,
 documents, automobile conditions, metrics, accidents, delays, etc.
 
 ### 1. 3 Analysis
-TMS uses key performance indicators (KPI), e.g. cost per mile, cost
-per shipping unit, delivery performance, to control service quality,
-analyze statistics and generate reports.
+TMS uses key performance indicators (KPIs), e.g. cost per mile, cost
+per shipping unit, delivery performance, control service quality,
+analyse statistics and generate reports.
 
 ## 2. 0 Intended Audience
 Administrators
