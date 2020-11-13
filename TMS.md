@@ -43,8 +43,8 @@ Create the below forms for seamless service to users and vendors.
 **Form 1:** For users, to fill name of the person, contact details and
 an address to where the shipment/baggage to be delivered and
 payment details according to the relevant factors like weight, size
-of the baggage and distance between the sending and the
-receiving location.
+of the baggage and distance between the source and the
+destination.
 
 **Form 2:** For vendors, to fill their respective details like name,
 contact information and location.
