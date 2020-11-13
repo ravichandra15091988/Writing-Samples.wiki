@@ -4,6 +4,7 @@
 A transportation management system (TMS) is an enterprise software to manage the process of the movement and storage of goods .TMS is an
 integration platform that enables clients to handle and optimise all kinds of logistics operations.
 
+**Features**
 * Presents a request form to the consigner
 * Enables a platform to transport vendors to connect to the consigners
 * Enables an option for tracking consignment for both consignee and consigner((Material contractors)
