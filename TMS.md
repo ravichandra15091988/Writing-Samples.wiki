@@ -7,7 +7,7 @@ integration platform that enables clients to handle and optimise all kinds of lo
 **Features**
 * Presents a request form to the consigner
 * Enables a platform to transport vendors to connect to the consigners
-* Enables an option for tracking consignment for both consignee and consigner((Material contractors)
+* Enables an option for tracking consignment for both consignee and consigner(Material contractors)
 * Enables an option for inventory management
 
 Using this tool we can perform these main functions which include Planning, Execution and Analysis.
