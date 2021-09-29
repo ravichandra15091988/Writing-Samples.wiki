@@ -31,7 +31,7 @@ You can define your own cargo space or adjust an existing space before you start
 
 **Intended Audience**
 
-Organisations which want to ship their Cargo.
+End Users
 
 **Features**
 
