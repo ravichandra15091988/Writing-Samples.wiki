@@ -20,7 +20,7 @@ These materials and all Pier2Pier software products are copyrighted and all righ
 
 **About the user guide**
 
-This user guide helps you know details about the use of the 3D Load Calculator tool that is used in Cargo services. As the name suggests, this tool helps you to calculate the load of your baggage when you enter the dimensions(either Box or Cylindrical) of your baggage.
+This user guide helps you to know details about the use of the 3D Load Calculator tool that is used in Cargo services. As the name suggests, this tool helps you to calculate the load of your baggage when you enter the dimensions(either Box or Cylindrical) of your baggage.
 
 **Introduction**
 
