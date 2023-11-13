@@ -1,4 +1,0 @@
-# Refer to the below samples
-
-* https://github.com/ravichandra15091988/Writing-Samples/wiki/3D-Load-Calculator-----User-Guide
-* https://github.com/ravichandra15091988/Writing-Samples/wiki/Google-Stream-Video!
