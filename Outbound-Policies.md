@@ -30,7 +30,7 @@ To set up the Outbound policies,
 2. Click  the gear icon at the top (or) hover over  icon at the top left corner. 
 3. In the bottom of the left menu, click **Configurations.** 
 4. In the left menu, under **Data Ingestion**, click **Integrations.** 
-5. Navigate to **ITSM** or **Security** integrations. For example, **Jira. **
+5. Navigate to **ITSM** or **Security** integrations. For example, **Jira.**
 6. Enable the integration and complete the details in **Authentication** and **Tenant Mapping.** 
 7. Click the **Outbound Policy** and then, click **Add Policy**. 
    The Add policy screen opens. 
@@ -39,8 +39,8 @@ To set up the Outbound policies,
    For the value, select a value from the drop-down list or enter it manually, depending on the field type.The condition is used to determine the records 
    to which the rule will apply. 
 
-   A condition expression can consist of several phrases, joined by an And or Or. For each phrase, select a field, operator, and value. Click the   
-   button to add an additional row. Use the parentheses and And/Or options to join the phrases together to form a condition expression. 
+   A condition expression can consist of several phrases, joined by an And or Or. For each phrase, select a field, operator, and value. Click the button 
+   to add an additional row. Use the parentheses and And/Or options to join the phrases together to form a condition expression. 
 10. Click **Submit**. 
 
 # Viewing an Outbound Policy 
@@ -48,41 +48,41 @@ To set up the Outbound policies,
 To view an Outbound policy, 
 
 1. Click  the gear icon at the top (or) hover over  icon at the top left corner. 
-2. In the bottom of the left menu, click Configurations. 
-3. In the left menu, under Data Ingestion, click Integrations. 
-4. Navigate to ITSM or Security integrations. For example, Jira. 
-5. Click the Outbound Policy.  
+2. In the bottom of the left menu, click **Configurations.** 
+3. In the left menu, under **Data Ingestion**, click **Integrations.**
+4. Navigate to **ITSM** or **Security** integrations. For example, **Jira.** 
+5. Click the **Outbound Policy**.  
 6. In the policy listing page, click the desired policy or scroll right and click   three dots. 
    A drop-down list opens. 
-7. Click View to open your desired outbound policy. 
+7. Click **View** to open your desired outbound policy. 
 
 # Editing an Outbound Policy 
 
 To edit an Outbound policy, 
 
-Click  the gear icon at the top (or) hover over  icon at the top left corner. 
-In the bottom of the left menu, click Configurations. 
-In the left menu, under Data Ingestion, click Integrations. 
-Navigate to ITSM or Security integrations. For example, Jira. 
-Click the Outbound Policy. 
-In the policy listing page, scroll right and click  three dots. 
- A drop-down list opens. 
-Click Edit.  
-An editing window opens. 
-Edit the desired fields in the form. 
-Click Update to save the changes. 
+1. Click  the gear icon at the top (or) hover over  icon at the top left corner. 
+2. In the bottom of the left menu, click **Configurations.** 
+3. In the left menu, under **Data Ingestion**, click **Integrations**. 
+4. Navigate to **ITSM** or **Security** integrations. For example, **Jira.** 
+5. Click the **Outbound Policy.** 
+6. In the policy listing page, scroll right and click  three dots. 
+   A drop-down list opens. 
+7. Click **Edit.**  
+   An editing window opens. 
+8. Edit the desired fields in the form. 
+9. Click **Update** to save the changes. 
 
 # Deleting an Outbound Policy 
 
 To delete an Outbound policy, 
 
 1. Click  the gear icon at the top (or) hover over  icon at the top left corner. 
-2. In the bottom of the left menu, click Configurations. 
-3. In the left menu, under Data Ingestion, click Integrations. 
-4. Navigate to ITSM or Security integrations. For example, Jira or Chronicle SOAR. 
-5. Click the Outbound Policy. 
+2. In the bottom of the left menu, click **Configurations.** 
+3. In the left menu, under **Data Ingestion**, click **Integrations.** 
+4. Navigate to **ITSM** or **Security** integrations. For example, **Jira**. 
+5. Click the **Outbound Policy.** 
 6. In the policy listing page, scroll right and click  three dots. 
    A drop-down list opens. (or) 
 7. Checkbox next to each policy that you would prefer to remove. 
-8. Click Delete.  
+8. Click **Delete.**  
    The Outbound policy will be removed from the listing page.
