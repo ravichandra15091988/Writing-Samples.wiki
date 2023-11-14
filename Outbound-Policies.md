@@ -8,7 +8,7 @@ In addition, enabling Outbound policies allow you to scan the incoming events, f
 
 **Note:** The Outbound policies are applicable for ITSM (Jira, ServiceNow) and Security (Chronicle SOAR) integrations. 
 
-# How Outbound policies work 
+# How Outbound Policies Work 
 
 The following sequence of actions takes place during the execution of the outbound policy: 
 
