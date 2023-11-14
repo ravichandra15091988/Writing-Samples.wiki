@@ -27,7 +27,7 @@ For the existing integrations, the defined outbound policies lookup for tenant l
 To set up the Outbound policies, 
 
 1. Login to Resolution Intelligence with your credentials. 
-2. Click the ![image](https://github.com/ravichandra15091988/Writing-Samples/blob/master/Picture2.png) gear icon at the top (or) hover over ![](Picture3.png)  icon at the top left corner. 
+2. Click the ![Picture2](https://github.com/ravichandra15091988/Writing-Samples/blob/master/Picture2.png) gear icon at the top (or) hover over ![](Picture3.png)  icon at the top left corner. 
 3. In the bottom of the left menu, click **Configurations.** 
 4. In the left menu, under **Data Ingestion**, click **Integrations.** 
 5. Navigate to **ITSM** or **Security** integrations. For example, **Jira.**
