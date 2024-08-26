@@ -93,8 +93,3 @@ GET [https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY](https://api.nasa.gov/
 **Image Preview**
 
 "url": "https://apod.nasa.gov/apod/image/1905/iss059e019043_1024.jpg"
-
-[1](assets/nasa1.jpg)
-# Results Validation in Postman
-
-**Sending Request and Receiving a Response**
