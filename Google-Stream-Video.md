@@ -1,9 +1,7 @@
-# Welcome to Google Stream Video!
-
-### Getting Started
+## Getting Started
 Google Stream is a video streaming service which offers a live streaming of Sports and musical events, a wide variety of movies, famous TV shows and Documentaries. Users can stream on various devices using this Application.
 
-#### How to download Google Stream Application
+### How to download Google Stream Application
 
 Following steps help you to download the Application.
 * Go to Google play store on your device.
@@ -13,7 +11,7 @@ Following steps help you to download the Application.
 * Exit from the Play Store.
 * Open an installed Application.
 
-#### How to Sign into Google Stream Application
+### How to Sign into Google Stream Application
 
 Following steps help you to start streaming on any device.
 * Create an account with a username and set a password Or you can login with google account using your user name and password.
