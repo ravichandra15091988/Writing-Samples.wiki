@@ -96,4 +96,10 @@ GET [https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY](https://api.nasa.gov/
 
 # Results Validation in Postman
 
-![nasa2]()
+**Sending Request and Receiving Response**
+
+![nasa2](https://github.com/ravichandra15091988/Writing-Samples/blob/master/Nasa2.png)
+
+**Preview in Postman**
+
+![nasa1](https://github.com/ravichandra15091988/Writing-Samples/blob/master/assets/nasa1.jpg)
