@@ -73,6 +73,20 @@ GET [https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY](https://api.nasa.gov/
 
 # Sample Query and Response
 
+**HTTP Request**
 | Method | Endpoint  | 
 |-----------|--------|
 | GET   | https://api.nasa.gov/planetary/apod?api_key=NNKOjkoul8n1CH18TWA9gwngW1s1SmjESPjNoUFo | 
+
+**Query Parameters**
+
+| Parameter | Type   | Default   | Description                                |
+|-----------|--------|-----------|--------------------------------------------|
+| API_KEY   | STRING | DEMO_KEY  | api.nasa.gov key for expanded usage         |
+
+**Response**
+
+| Status | 200 OK |
+|--------|--------|
+| **Body** | {<br> &nbsp;&nbsp;&nbsp;&nbsp;"date": "2019-05-02",<br> &nbsp;&nbsp;&nbsp;&nbsp;"explanation": "Orbiting 400 kilometers above Quebec, Canada, planet Earth, the International Space Station Expedition 59 crew captured this snapshot of the broad St. Lawrence River and curiously circular Lake Manicouagan on April 11. Right of center, the ring
+
