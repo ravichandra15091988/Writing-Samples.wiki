@@ -71,5 +71,8 @@ GET [https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY](https://api.nasa.gov/
 |-----------|--------|-----------|--------------------------------------------|
 | API_KEY   | STRING | DEMO_KEY  | api.nasa.gov key for expanded usage         |
 
+# Sample Query and Response
 
-
+| Method | Endpoint  | 
+|-----------|--------|
+| GET   | https://api.nasa.gov/planetary/apod?api_key=NNKOjkoul8n1CH18TWA9gwngW1s1SmjESPjNoUFo | 
