@@ -24,7 +24,6 @@ Following steps help you to start streaming on any device.
 Google Stream provides the following benefits:
 
 * 24/7 customer support, if you face any difficulties while streaming on your device.
-* 60 days free trial for new user and affordable plans to pick a wide variety of shows and movies after expiring your free trial.
 * Advertisement free streaming based on your plan.
 * You can watch your favourite shows and movies in various languages such as Chinese, Japanese, and English depends upon your choice.
 * You can choose subtitles as per your choice(style and format of the subtitles).
