@@ -50,3 +50,22 @@ Application api.nasa.gov uses conventional HTTP response codes to indicate the s
 | 404 ¬ Not Found               | The requested resource does not exist.                             |
 | 500, 502, 503, 504 ¬ Server Errors | Something went wrong on the API’s end. (These are rare.)        |
 
+# APOD - Procedure for Request and Response
+
+NASA APOD (NASA Astronomy Picture of Day). One of the most popular websites at NASA. In fact, this website is one of the [most popular websites](https://analytics.usa.gov/) across all federal agencies. This endpoint structures the APOD imagery and associated metadata so that it can be repurposed for other applications. 
+
+**HTTP Request**
+
+GET [https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY](https://api.nasa.gov/planetary/apod)
+
+**Request Break down**
+
+| Method | URL                    | Resource        | Parameters              |
+|--------|------------------------|-----------------|-------------------------|
+| GET    | https://api.nasa.gov    | /planetary/apod | ?api_key=DEMO_KEY        |
+|        | - **Fetches the value**: Base URI | - **Resource**: The resource typically refers to some object or set of objects that are exposed at an API endpoint. | - **Parameters**: Options you can pass with the endpoint (such as specifying the response format or the amount returned) to influence the response. |
+
+
+**Description:**
+
+
