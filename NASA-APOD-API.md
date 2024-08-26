@@ -102,4 +102,4 @@ GET [https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY](https://api.nasa.gov/
 
 **Preview in Postman**
 
-![nasa1](https://github.com/ravichandra15091988/Writing-Samples/blob/master/assets/nasa1.jpg)
+![nasa3](https://github.com/ravichandra15091988/Writing-Samples/blob/master/assets/nasa3.png)
