@@ -65,4 +65,11 @@ GET [https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY](https://api.nasa.gov/
 | GET    | https://api.nasa.gov    | /planetary/apod | ?api_key=DEMO_KEY        |
 |        | Fetches the value | The resource typically refers to some object or set of objects that are exposed at an API endpoint. | Options you can pass with the endpoint (such as specifying the response format or the amount returned) to influence the response. |
 
+**Query Parameters**
+
+| Parameter | Type   | Default   | Description                                |
+|-----------|--------|-----------|--------------------------------------------|
+| API_KEY   | STRING | DEMO_KEY  | api.nasa.gov key for expanded usage         |
+
+
 
