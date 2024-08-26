@@ -1,0 +1,40 @@
+# Introduction to NASA
+
+NASA – or the National Aeronautics and Space Administration, to give it its full name – is an American government agency focused on space exploration, aero-nautics, and aerospace research.
+
+# Scope of Document
+
+Most developers getting started with api.nasa.gov wish to leverage NASA data in their applications and services, and this is encouraged. There are also developers that have existing APIs that they may wish to [contribute](https://api.nasa.gov/index.html#contributing) to the NASA API site. This document consists of the only API documentation for NASA APOD (NASA Astronomy Picture of Day).
+
+# NASA API APOD Portal
+
+The objective of the NASA API (Application Programming Interface) site is to make NASA data, especially imagery, eminently accessible to application develop-ers. When a user sends a request with APOD as an endpoint, the API responds to the user with the picture of the day from the NASA image repository.
+
+# Authentication
+
+Authentication is in place on api.nasa.gov to enable developer’s greater access to backend resources. Although api.nasa.gov web services can be accessed without an API key, this introduces limitations related to rate limiting of calls. To understand how to use your API key to sign calls, details about web service and DEMO_KEY rate limits, and viewing current usage, please visit the API authentication section on the NASA API listing page for detailed information.
+
+## Web Service Rate Limits
+
+Limits are placed on the number of API requests you may make using your API key. Rate limits may vary by service, but the defaults are:
+
+Hourly Limit: 1,000 requests per hour
+
+For each API key, these limits are applied across all api.nasa.gov API requests. Exceeding these limits will lead to your API key being temporarily blocked from making further requests. The block will automatically be lifted by waiting an hour. If you need higher rate limits, contact us.
+
+## DEMO_KEY Rate Limits
+
+In documentation examples, the special DEMO_KEY api key is used. This API key can be used for initially exploring APIs prior to signing up, but it has much lower rate limits, so you’re encouraged to sign up for your own API key if you plan to use the API (signup is quick and easy). The rate limits for the DEMO_KEY are:
+
+Hourly Limit: 30 requests per IP address per hour
+Daily Limit: 50 requests per IP address per day
+
+# API Reference
+
+The [api.nasa.gov](https://api.nasa.gov/planetary/apod%20)/planetary/apod is organized around REST (Representational State Transfer). 
+This API has predictable, resource¬oriented URLs, and uses HTTP response codes to indicate API errors. 
+
+**API Root / Base URL**
+- https://api.nasa.gov
+**API resources**
+- /planetary/apod
